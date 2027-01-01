@@ -1,8 +1,14 @@
-# Simple.
+<p align="center">
+  <img src="./simple-banner.svg" alt="Simple. — Simple is beautiful." width="760" />
+</p>
 
-> ***Simple is beautiful.***
+<p align="center">
+  <em>Inspired by the classic Unix philosophy: <strong>do one thing, and do it well.</strong></em>
+</p>
 
-Inspired by the classic Unix philosophy: **do one thing, and do it well.**
+---
+
+### Philosophy
 
 Every tool in the **Simple.** collection is built around four rules:
 - **100% Offline** — works locally, no cloud or accounts required
@@ -12,13 +18,13 @@ Every tool in the **Simple.** collection is built around four rules:
 
 ---
 
-## Projects
+### Projects
 
-| Project | Platform | Description | Status |
+| Project | Platform | Description | Release |
 | :--- | :---: | :--- | :---: |
-| **[SimplReed](https://github.com/Luciogit26/SimplReed)** | Android | Lightweight, ad-free comic & eBook reader (**PDF, CBR/RAR5, CBZ, EPUB, TXT**) with direct **USB OTG** reading, Library & Bookmarks. | [Release v3.0.0](https://github.com/Luciogit26/SimplReed/releases/latest) |
+| **[SimplReed](https://github.com/Luciogit26/SimplReed)** | Android | Lightweight, ad-free comic & eBook reader (**PDF, CBR/RAR5, CBZ, EPUB, TXT**) with direct **USB OTG** reading, Library & Bookmarks. | [v3.0.0 APK](https://github.com/Luciogit26/SimplReed/releases/latest) |
 | **SimpleAvc** | Desktop | Minimalist offline video / AVC converter built with the same no-bloat philosophy. | *Coming soon* |
 
 ---
 
-<sub>*Less clutter. More focus. Simple is beautiful.*</sub>
+<p align="center"><sub><em>Less clutter. More focus. Simple is beautiful.</em></sub></p>
