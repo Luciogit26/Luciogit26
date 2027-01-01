@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./simple-banner.svg" alt="Simple. — Simple is beautiful." width="760" />
+  <img src="./simple-banner.png" alt="Simple. — Simple is beautiful." width="820" />
 </p>
 
 <p align="center">
